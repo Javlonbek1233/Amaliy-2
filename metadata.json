@@ -1,0 +1,8 @@
+{
+  "name": "FoodMap AI",
+  "description": "An interactive AI-powered restaurant discovery platform providing live map explorations, curated cuisine matchings, mood-based AI recommendations, real reviews, delivery tracking simulations, and premium styling.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
